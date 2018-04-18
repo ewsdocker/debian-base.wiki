@@ -2,7 +2,7 @@
 
 **ewsdocker/debian-base** is a version of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image modified for use with **Debian 9**.  It adds several system utilities and libraries that are nominally required to properly utilize the **library/debian** docker image, and adds system initialization and supervisor functions for better control.  
 
-A pre-made docker image of **ewsdocker/debian-base** is available from [ewsdocker](https://hub.docker.com/r/ewsdocker/debian-base/).
+A pre-made docker image of **ewsdocker/debian-base** is available from [ewsdocker/debian-base](https://hub.docker.com/r/ewsdocker/debian-base/) at [Docker Hub](https://hub.docker.com).
 
 ______
 ### Packages
@@ -29,25 +29,26 @@ Among the additional packages are
   <li><b>wget</b></li> 
   <li><b>zip</b></li>
 </ul>
-______
-### Documentation
-Documentation for this docker image is provided by the original [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image documentation at https://github.com/nimmis/docker-ubuntu.
+______  
+### Documentation  
+Documentation for this docker image is provided by the original [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image documentation at https://github.com/nimmis/docker-ubuntu.  
 
-When following the narrative, replace [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) with **ewsdocker/debian-base**, and **ubuntu** with **debian**.  The provided functions and utilities are identical to the original image, except that they are being run under **Debian**.
+When following the narrative, replace [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) with **ewsdocker/debian-base**, and **ubuntu** with **debian**.  The provided functions and utilities are identical to the original image, except that they are being run under **Debian**.  
 
-______
-### Creating a container
-The following command will create a docker container named *base* and start a console version of *bash*:
+______  
+### Creating a container  
+The following command will create a docker container named *base* and start a console version of *bash*:  
 
     docker run -it \
                --rm \
                --name=base \
            ewsdocker/debian-base  
-______
-## Simple tests
 
-#### Test 1
-Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:
+______  
+## Simple tests  
+
+#### Test 1  
+Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:  
 
     docker run -it --rm --name=base ewsdocker/debian-base:latest  
     *** open logfile  
@@ -66,14 +67,14 @@ Press the Ctrl/C combination and the container should exit, something similar to
     sh: 1: ps: not found  
     *** Killing all processes...  
 
-______
-### locale
-The following locale is automatically created in the image:
+______  
+### locale  
+The following locale is automatically created in the image:  
 
     locale-gen en_US
     update-locale LANG=C.UTF-8 LC_MESSAGES=POSIX  
   
-This setting may be changed in the Dockerfile (using the RUN command) when building a new container from the *ewsdocker/debian-base* image, 
+This setting may be changed in the Dockerfile (using the RUN command) when building a new container from the **ewsdocker/debian-base** image. 
 
 ------
 ### License
