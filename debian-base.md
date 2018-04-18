@@ -17,6 +17,7 @@ Among the additional packages are
   <li><b>libcurl3-gnutls</b></li>
   <li><b>locales</b></li>
   <li><b>logrotate</b></li> 
+  <li><b>lsb_release</b></li>
   <li><b>nano</b></li> 
   <li><b>patch</b></li> 
   <li><b>psmisc</b></li>
