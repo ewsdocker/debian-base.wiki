@@ -1,38 +1,39 @@
-# EarthWalkSoftware/debian-base
+# ewsdocker/debian-base
 
-*EarthWalkSoftware/debian-base* is a version of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image modified for use with *Debian 9*.  It adds several system utilities and libraries that are nominally required to properly utilize the *library/debian* docker image, and adds system initialization and supervisor functions for better control.  
+**ewsdocker/debian-base** is a version of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image modified for use with **Debian 9**.  It adds several system utilities and libraries that are nominally required to properly utilize the **library/debian** docker image, and adds system initialization and supervisor functions for better control.  
 
-A pre-made docker image of *earthwalksoftware/debian-base* is available from [EarthWalkSoftware](https://hub.docker.com/r/earthwalksoftware/debian-base/) at https://hub.docker.com/r/earthwalksoftware/debian-base/
+A pre-made docker image of **ewsdocker/debian-base** is available from [ewsdocker](https://hub.docker.com/r/ewsdocker/debian-base/).
 
 ______
 ### Packages
-Among the additional packages are 
-- *apt*
-- *apt-transport-https*  
-- *cron* 
-- *curl*
-- *git*
-- *less*
-- *libcurl3-gnutls*
-- *locales*
-- *logrotate* 
-- *nano* 
-- *patch* 
-- *psmisc*
-- *software-properties-common*
-- *sudo* 
-- *supervisor*
-- *syslog-ng* 
-- *syslog-ng-core* 
-- *unzip* 
-- *wget* 
-- *zip*
-
+Among the additional packages are  
+<ul>
+  <li><b>apt</b></li>
+  <li><b>apt-transport-https</b></li>  
+  <li><b>cron</b></li> 
+  <li><b>curl</b></li>
+  <li><b>git</b></li>
+  <li><b>less</b></li>
+  <li><b>libcurl3-gnutls</b></li>
+  <li><b>locales</b></li>
+  <li><b>logrotate</b></li> 
+  <li><b>nano</b></li> 
+  <li><b>patch</b></li> 
+  <li><b>psmisc</b></li>
+  <li><b>software-properties-common</b></li>
+  <li><b>sudo</b></li> 
+  <li><b>supervisor</b></li>
+  <li><b>syslog-ng</b></li> 
+  <li><b>syslog-ng-core</b></li> 
+  <li><b>unzip</b></li> 
+  <li><b>wget</b></li> 
+  <li><b>zip</b></li>
+</ul>
 ______
 ### Documentation
 Documentation for this docker image is provided by the original [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image documentation at https://github.com/nimmis/docker-ubuntu.
 
-When following the narrative, replace [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) with *earthwalksoftware/debian-base*, and *ubuntu* with *debian*.  The provided functions and utilities are identical to the original image, except that they are being run under *Debian*.
+When following the narrative, replace [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) with **ewsdocker/debian-base**, and **ubuntu** with **debian**.  The provided functions and utilities are identical to the original image, except that they are being run under **Debian**.
 
 ______
 ### Creating a container
@@ -41,14 +42,14 @@ The following command will create a docker container named *base* and start a co
     docker run -it \
                --rm \
                --name=base \
-           earthwalksoftware/debian-base  
+           ewsdocker/debian-base  
 ______
 ## Simple tests
 
 #### Test 1
-Copy the docker command above (*Creating a container*) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:
+Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:
 
-    docker run -it --rm --name=base debian-base:latest  
+    docker run -it --rm --name=base ewsdocker/debian-base:latest  
     *** open logfile  
     *** Run files in /etc/my_runonce/  
     *** Run files in /etc/my_runalways/  
@@ -72,11 +73,11 @@ The following locale is automatically created in the image:
     locale-gen en_US
     update-locale LANG=C.UTF-8 LC_MESSAGES=POSIX  
   
-This setting may be changed in the Dockerfile (using the RUN command) when building a new container from the *earthwalksoftware/debian-base* image, 
+This setting may be changed in the Dockerfile (using the RUN command) when building a new container from the *ewsdocker/debian-base* image, 
 
 ------
 ### License
-The earthwalksoftware/debian-base release conforms to the terms of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) license.
+The ewsdocker/debian-base release conforms to the terms of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) license.
 ____
 
-*2018-01-20. Jay Wheeler @ EarthWalkSoftware*
+*2018-04-17. Jay Wheeler @ EarthWalkSoftware*

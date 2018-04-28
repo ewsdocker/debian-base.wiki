@@ -1,10 +1,10 @@
-[Home](https://github.com/EarthWalkSoftware/debian-base/wiki)
+[Home](https://github.com/ewsdocker/debian-base/wiki)
 
 ____
 
-[debian-base](https://github.com/EarthWalkSoftware/debian-base/wiki/debian-base)
+[debian-base](https://github.com/ewsdocker/debian-base/wiki/debian-base)
 
-[Docker Tags](https://github.com/EarthWalkSoftware/debian-base/wiki/Docker-Tags)
+[Docker Tags](https://github.com/ewsdocker/debian-base/wiki/Docker-Tags)
 
 _____
 

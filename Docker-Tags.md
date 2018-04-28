@@ -1,6 +1,6 @@
-### debian-base Docker Tags
+### ewsdocker/debian-base Docker Tags
 ----
-**docker pull** will pull the **latest** image by default.  The Docker **latest** tag is based on the GitHub **master** source, which is the development version, and quite possibly unstable.  Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/earthwalksoftware/debian-base/tags/) page.  
+**docker pull** will pull the **latest** image by default.  The Docker **latest** tag is based on the GitHub **master** source, which is the development version, and quite possibly unstable.  Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-base/tags/) page.  
 
 The most stable Docker version is the 3-number tag (1.x.x, 2.x.x) which ends in a 0 (1.x.0, 2.x.0).  This is intended to be a stable base tag. Otherwise it is a patch to the base tag, and is designed to apply fixes or experimental features.  When the fixes / features are stable, the middle number is increased by 1 and the last number is reset to 0, indicating a stable version and a new base tag.
 
@@ -18,7 +18,28 @@ The following table shows the relationship between the current **Docker Tag** _n
   </thead>
   <tbody>
     <tr>
+      <td style="color:blue;">2.0.2</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td style="color:blue;">2.0.1</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td style="color:blue;">2.0.0</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
       <td style="color:blue;">latest</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        &nbsp;
+      </td>
+    </tr>
+    <tr>
+      <td style="color:blue;">2.0.2</td>
       <td>9.3</td>
     </tr>
     <tr>
@@ -30,18 +51,10 @@ The following table shows the relationship between the current **Docker Tag** _n
       <td>9.3</td>
     </tr>
     <tr>
-      <td style="color:blue;">9.3</td>
-      <td>9.3</td>
-    </tr>
-    <tr>
       <td colspan=2>&nbsp;</td>
     </tr>
     <tr>
       <td style="color:green;">1.0.0</td>
-      <td>9.2</td>
-    </tr>
-    <tr>
-      <td style="color:green;">9.2</td>
       <td>9.2</td>
     </tr>
   </tbody>
