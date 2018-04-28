@@ -1,4 +1,4 @@
-### ewsdocker/debian-base Docker Tags
+## ewsdocker/debian-base Docker Tags
 ----
 **docker pull** will pull the **latest** image by default.  The Docker **latest** tag is based on the GitHub **master** source, which is the development version, and quite possibly unstable.  Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-base/tags/) page.  
 
@@ -7,54 +7,93 @@ The most stable Docker version is the 3-number tag (1.x.x, 2.x.x) which ends in 
 Other GitHub source tags, if available, can be selected in the **Branch** selection box.
 ____
 
-The following table shows the relationship between the current **Docker Tag** _name_ and **Debian** _version_:  
+The following table shows the relationship between the current **Docker Tag** _name_ **GitHub** _version_, and **Debian** _version_:  
 
 <table>
   <thead>
     <tr>
-      <th>Tag</th>
-      <th>Debian</th>
+      <th>Docker Tag</th>
+      <th>GitHub Version</th>
+      <th>Debian Version</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="color:blue;">2.0.2</td>
+      <td><b>edge</b></td>
+      <td>3.0.5</td>
       <td>9.4</td>
     </tr>
     <tr>
-      <td style="color:blue;">2.0.1</td>
+      <td><b>latest</b></td>
+      <td>3.0.4</td>
       <td>9.4</td>
     </tr>
     <tr>
-      <td style="color:blue;">2.0.0</td>
+      <td><b>stable</b></td>
+      <td>3.0.4</td>
       <td>9.4</td>
     </tr>
     <tr>
-      <td style="color:blue;">latest</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td colspan="2">
+      <td colspan="3">
         &nbsp;
       </td>
     </tr>
     <tr>
-      <td style="color:blue;">2.0.2</td>
+      <td><b>3.0.5</b></td>
+      <td>3.0.5</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td><b>3.0.4</b></td>
+      <td>3.0.4</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td><b>3.0.3</b></td>
+      <td>3.0.3</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td><b>3.0.2</b></td>
+      <td>3.0.2</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td><b>3.0.1</b></td>
+      <td>3.0.1</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td><b>3.0.0</b></td>
+      <td>3.0.0</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        &nbsp;
+      </td>
+    </tr>
+    <tr>
+      <td><b>2.0.2</b></td>
+      <td>2.0.2</td>
       <td>9.3</td>
     </tr>
     <tr>
-      <td style="color:blue;">2.0.1</td>
+      <td><b>2.0.1</b></td>
+      <td>2.0.1</td>
       <td>9.3</td>
     </tr>
     <tr>
-      <td style="color:blue;">2.0.0</td>
+      <td><b>2.0.0</b></td>
+      <td>2.0.0</td>
       <td>9.3</td>
     </tr>
     <tr>
-      <td colspan=2>&nbsp;</td>
+      <td colspan=3>&nbsp;</td>
     </tr>
     <tr>
-      <td style="color:green;">1.0.0</td>
+      <td><b>1.0.0</b></td>
+      <td>1.0.0</td>
       <td>9.2</td>
     </tr>
   </tbody>
@@ -63,6 +102,4 @@ The following table shows the relationship between the current **Docker Tag** _n
 **NOTES**:  
   - The GitHub **Master** branch is the source for the Docker **latest** tag.  
   - The **highest numbered** Docker tag (e.g. - _2.0.0_) is the same as the Docker **latest** tag.  
-  - The **9.2** tag is the same as **1.0.0**, 
-  - The **9.3** tag is the same as the **2.0.0** tag.
 
