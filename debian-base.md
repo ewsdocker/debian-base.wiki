@@ -2,8 +2,6 @@
 
 **ewsdocker/debian-base** is a version of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image modified for use with **Debian 9**.  It adds several system utilities and libraries that are nominally required to properly utilize the **library/debian** docker image, and adds system initialization and supervisor functions for better control.  
 
-A pre-made docker image of **ewsdocker/debian-base** is available from [ewsdocker](https://hub.docker.com/r/ewsdocker/debian-base/).  
-
 A pre-made docker image of **ewsdocker/debian-base** is available from [ewsdocker/debian-base](https://hub.docker.com/r/ewsdocker/debian-base/) at [Docker Hub](https://hub.docker.com).  
 ______  
 ### Packages  
