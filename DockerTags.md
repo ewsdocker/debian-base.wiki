@@ -21,17 +21,17 @@ The following table shows the relationship between the current **Docker Tag** _n
   <tbody>
     <tr>
       <td><b>edge</b></td>
-      <td>3.0.8</td>
+      <td>3.0.9</td>
       <td>9.4</td>
     </tr>
     <tr>
       <td><b>latest</b></td>
-      <td>3.0.7</td>
+      <td>3.0.9</td>
       <td>9.4</td>
     </tr>
     <tr>
       <td><b>stable</b></td>
-      <td>3.0.7</td>
+      <td>3.0.9</td>
       <td>9.4</td>
     </tr>
     <tr>
