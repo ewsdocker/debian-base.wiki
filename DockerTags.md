@@ -20,24 +20,15 @@ The following table shows the relationship between the current **Docker Tag** _n
   </thead>
   <tbody>
     <tr>
-      <td><b>edge</b></td>
-      <td>3.0.9</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
       <td><b>latest</b></td>
       <td>3.0.9</td>
       <td>9.4</td>
     </tr>
+    <tr><td colspan="3">&nbsp;</td></tr>
     <tr>
-      <td><b>stable</b></td>
+      <td><b>3.0.9</b></td>
       <td>3.0.9</td>
       <td>9.4</td>
-    </tr>
-    <tr>
-      <td colspan="3">
-        &nbsp;
-      </td>
     </tr>
     <tr>
       <td><b>3.0.8</b></td>
@@ -64,54 +55,7 @@ The following table shows the relationship between the current **Docker Tag** _n
       <td>3.0.4</td>
       <td>9.4</td>
     </tr>
-    <tr>
-      <td><b>3.0.3</b></td>
-      <td>3.0.3</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td><b>3.0.2</b></td>
-      <td>3.0.2</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td><b>3.0.1</b></td>
-      <td>3.0.1</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td><b>3.0.0</b></td>
-      <td>3.0.0</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td colspan="3">
-        &nbsp;
-      </td>
-    </tr>
-    <tr>
-      <td><b>2.0.2</b></td>
-      <td>2.0.2</td>
-      <td>9.3</td>
-    </tr>
-    <tr>
-      <td><b>2.0.1</b></td>
-      <td>2.0.1</td>
-      <td>9.3</td>
-    </tr>
-    <tr>
-      <td><b>2.0.0</b></td>
-      <td>2.0.0</td>
-      <td>9.3</td>
-    </tr>
-    <tr>
-      <td colspan=3>&nbsp;</td>
-    </tr>
-    <tr>
-      <td><b>1.0.0</b></td>
-      <td>1.0.0</td>
-      <td>9.2</td>
-    </tr>
+    <tr><td colspan="3">&nbsp;</td></tr>
   </tbody>
 </table>  
 
