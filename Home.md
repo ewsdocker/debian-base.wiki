@@ -2,6 +2,17 @@
 
 **ewsdocker/debian-base** is a version of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image modified for use with *Debian 9*.  It adds several system utilities and libraries that are nominally required to properly utilize the *library/debian* docker image, and adds system initialization and supervisor functions for better control.  
 
+
+<table>
+ <thead>
+  <tr><th>NOTE</td=h></tr>
+ </thead>
+ <tbody>
+  <tr><td><b>ewsdocker/debian-base</b> is designed to be used on a Linux system configured to support <b>Docker</b> <i>user namespace</i>s.  Refer to <a href="https://github.com/ewsdocker/ewsdocker.github.io/wiki/UserNS-Overview">ewsdocker Containers and Docker User Namespaces</a> for an overview and additional information.</td>
+  </tr>
+ </tbody>
+</table>  
+
 ____  
 
 The following Wiki pages are available:  
