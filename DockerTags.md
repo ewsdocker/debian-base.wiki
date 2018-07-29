@@ -21,38 +21,18 @@ The following table shows the relationship between the current **Docker Tag** _n
   <tbody>
     <tr>
       <td><b>latest</b></td>
-      <td>3.0.9</td>
-      <td>9.4</td>
+      <td>9.0.5</td>
+      <td>9.5</td>
+    </tr>
+    <tr>
+      <td><b>9.0.5</b></td>
+      <td>9.0.5</td>
+      <td>9.5</td>
     </tr>
     <tr><td colspan="3">&nbsp;</td></tr>
     <tr>
       <td><b>3.0.9</b></td>
       <td>3.0.9</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td><b>3.0.8</b></td>
-      <td>3.0.8</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td><b>3.0.7</b></td>
-      <td>3.0.7</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td><b>3.0.6</b></td>
-      <td>3.0.6</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td><b>3.0.5</b></td>
-      <td>3.0.5</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td><b>3.0.4</b></td>
-      <td>3.0.4</td>
       <td>9.4</td>
     </tr>
     <tr><td colspan="3">&nbsp;</td></tr>

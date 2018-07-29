@@ -1,4 +1,4 @@
-## ewsdocker/debian-base
+### ewsdocker/debian-base
 
 **ewsdocker/debian-base** is a version of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image modified for use with **Debian 9**.  It adds several system utilities and libraries that are nominally required to properly utilize the **library/debian** docker image, and adds system initialization and supervisor functions for better control.  
 
@@ -54,7 +54,7 @@ ______
 #### Test 1  
 Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:  
 
-    docker run -it --rm --name=base ewsdocker/debian-base:latest  
+    docker run -it --rm --name=base ewsdocker/debian-base:9.5.0  
     *** open logfile  
     *** Run files in /etc/my_runonce/  
     *** Run files in /etc/my_runalways/  
@@ -85,4 +85,4 @@ This setting may be changed in the Dockerfile (using the RUN command) when build
 The ewsdocker/debian-base release conforms to the terms of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) license.
 ____
 
-*2018-04-28. Jay Wheeler @ EarthWalkSoftware*
+*2018-07-29. Jay Wheeler @ EarthWalkSoftware*
