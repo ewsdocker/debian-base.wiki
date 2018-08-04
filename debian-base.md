@@ -43,10 +43,14 @@ ______
 ### Creating a container  
 The following command will create a docker container named *base* and start a console version of *bash*:  
 
-    docker run -it \
-               --rm \
-               --name=base \
-           ewsdocker/debian-base  
+     docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-base-9.5.0:/root \
+               --name=debian-base-9.5.0 \
+           ewsdocker/debian-base:9.5.0 lms-setup  
 
 ______  
 ## Simple tests  

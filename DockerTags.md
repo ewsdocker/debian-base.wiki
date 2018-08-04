@@ -21,12 +21,12 @@ The following table shows the relationship between the current **Docker Tag** _n
   <tbody>
     <tr>
       <td><b>latest</b></td>
-      <td>9.0.5</td>
+      <td>9.5.0</td>
       <td>9.5</td>
     </tr>
     <tr>
-      <td><b>9.0.5</b></td>
-      <td>9.0.5</td>
+      <td><b>9.5.0</b></td>
+      <td>9.5.0</td>
       <td>9.5</td>
     </tr>
     <tr><td colspan="3">&nbsp;</td></tr>
@@ -39,7 +39,4 @@ The following table shows the relationship between the current **Docker Tag** _n
   </tbody>
 </table>  
 
-**NOTES**:  
-  - The GitHub **Master** branch is the source for the Docker **latest** tag.  
-  - The **highest numbered** Docker tag (e.g. - _2.0.0_) is the same as the Docker   **latest** tag.  
 
