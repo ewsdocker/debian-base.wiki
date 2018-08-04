@@ -31,4 +31,4 @@ ____
 
 ____  
 
-[NEXT&nbsp;&nbsp;==>  debian-base](https://github.com/ewsdocker/debian-base/wiki/debian-base)  
+[NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-base/wiki/QuickStart)  
