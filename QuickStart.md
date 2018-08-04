@@ -98,16 +98,13 @@ ____
 <dl>
  <dt>ewsdocker/debian-base:9.5.0</dt><dd>
   
-    docker run -e DISPLAY=unix${DISPLAY} \
-               -v /tmp/.X11-unix:/tmp/.X11-unix \
-               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-               -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/source:/source \
-               -v ${HOME}/workspace:/workspace \
-               -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-base-9.5.0:/root \
-               --name=debian-base-9.5.0 \
-          ewsdocker/debian-base:9.5.0  
+    docker run -it \
+           --rm \
+           -v /etc/localtime:/etc/localtime:ro \
+           -v ${HOME}/workspace-base-9.5.0:/workspace \
+           -v ${HOME}/.config/docker/debian-base-9.5.0:/root \
+           --name=debian-base-9.5.0 \
+       ewsdocker/debian-base:9.5.0  
 
   </dd>
  </dt>

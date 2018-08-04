@@ -33,8 +33,8 @@ ____
 
 ____  
 
-  - [Docker Image](https://hub.docker.com/r/ewsdocker/debian-base/)  
-    + A pre-built Docker image.  
+  - [License](https://github.com/ewsdocker/debian-base/wiki/License)  
+    + GNU General Public License.  
 
 ____  
 
