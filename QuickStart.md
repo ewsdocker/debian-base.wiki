@@ -98,7 +98,7 @@ ____
 <dl>
  <dt>ewsdocker/debian-base:9.5.0</dt><dd>
   
-    docker run -it \
+    docker run -d \
            --rm \
            -v /etc/localtime:/etc/localtime:ro \
            -v ${HOME}/workspace-base-9.5.0:/workspace \
@@ -118,16 +118,8 @@ ____
 **Test 1**  
 Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:  
 
-    docker run -it --rm --name=base ewsdocker/debian-base:9.5.0  
-    *** open logfile  
-    *** Run files in /etc/my_runonce/  
-    *** Run files in /etc/my_runalways/  
-    *** Booting supervisor daemon...  
-    *** Supervisor started as PID 6  
-    2017-12-27 01:33:15,975 CRIT Set uid to user 0  
-    *** Started processes via Supervisor......  
-    crond                            RUNNING   pid 10, uptime 0:00:03  
-    syslog-ng                        RUNNING   pid 9, uptime 0:00:03  
+    docker exec -it -t debian-base-9.5.0  
+
 
 Press the Ctrl/C combination and the container should exit, something similar to  
 
