@@ -10,7 +10,7 @@ ____
 
 The following table shows the relationship between the current **Docker Tag** _name_ **GitHub** _version_, and **Debian** _version_:  
 
-<table>
+<table border=1>
   <thead>
     <tr>
       <th>Docker Tag</th>
@@ -20,25 +20,35 @@ The following table shows the relationship between the current **Docker Tag** _n
   </thead>
   <tbody>
     <tr>
-      <td><b>edge</b></td>
-      <td>9.5.2</td>
-      <td>9.5</td>
+      <th>edge</th>
+      <th>9.5.4</th>
+      <th>9.5</th>
     </tr>
     <tr>
-      <td><b>9.5.1</b></td>
-      <td>9.5.1</td>
-      <td>9.5</td>
+      <th>9.5.3</th>
+      <th>9.5.3</th>
+      <th>9.5</th>
     </tr>
     <tr>
-      <td><b>9.5.0</b></td>
-      <td>9.5.0</td>
-      <td>9.5</td>
+      <th>9.5.2</th>
+      <th>9.5.2</th>
+      <th>9.5</th>
+    </tr>
+    <tr>
+      <th>9.5.1</th>
+      <th>9.5.1</th>
+      <th>9.5</th>
+    </tr>
+    <tr>
+      <th>9.5.0</th>
+      <th>9.5.0</th>
+      <th>9.5</th>
     </tr>
     <tr><td colspan="3">&nbsp;</td></tr>
     <tr>
-      <td><b>3.0.9</b></td>
-      <td>3.0.9</td>
-      <td>9.4</td>
+      <th>3.0.9</th>
+      <th>3.0.9</th>
+      <th>9.4</th>
     </tr>
     <tr><td colspan="3">&nbsp;</td></tr>
   </tbody>
