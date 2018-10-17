@@ -16,16 +16,16 @@ The following scripts will download the the selected **ewsdocker/debian-base** i
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ewsdocker/debian-base:9.5.3</dt><dd>
+ <dt>ewsdocker/debian-base:9.5.4</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-base-9.5.3:/root \
-               --name=debian-base-9.5.3 \
-           ewsdocker/debian-base:9.5.3 lms-setup  
+               -v ${HOME}/.config/docker/debian-base-9.5.4:/root \
+               --name=debian-base-9.5.4 \
+           ewsdocker/debian-base:9.5.4 lms-setup  
 
   </dd>
  </dt>
@@ -34,7 +34,7 @@ The <i>default</i> values will install all directories and contents in the <b>do
 Assuming the values shown above, the following table shows the mapping of the <i>docker host directories</i> to the corresponding <i>container volumes</i>:
 
 <ul>
-<table>
+<table border=1>
  <thead>
   <tr>
    <th>Container Volume</th>
@@ -43,27 +43,27 @@ Assuming the values shown above, the following table shows the mapping of the <i
  </thead>
  <tbody>
   <tr>
-   <td>/userbin</td>
+   <th>&nbsp;/userbin&nbsp;</th>
    <td>~/bin</td>
   </tr>
   <tr>
-   <td>/usrlocal</td>
+   <th>&nbsp;/usrlocal&nbsp;</th>
    <td>~/.local</td>
   </tr>
   <tr>
-   <td>/conf</td>
+   <th>&nbsp;/conf&nbsp;</th>
    <td>~/.config/docker</td>
   </tr>
   <tr>
-   <td>/root</td>
-   <td>~/.config/docker/debian-base-9.5.3</td>
+   <th>&nbsp;/root&nbsp;</th>
+   <td>~/.config/docker/debian-base-9.5.4</td>
   </tr>
  </tbody>
 </table>
 </ul>
 The following table shows the setting of container value(s):  
 <ul>
-<table>
+<table border=1>
  <thead>
   <tr>
    <th>Container Variable</th>
@@ -72,8 +72,13 @@ The following table shows the setting of container value(s):
  </thead>
  <tbody>
   <tr>
-   <td>LMS_BASE</td>
+   <th>&nbsp;LMS_BASE&nbsp;</th>
    <td>set to same value as /usrlocal<br>&nbsp;&nbsp;(used only for <b>lms-setup</b>)</td>
+  </tr>
+  <tr>
+   <th>&nbsp;LMSBUILD_VERSION&nbsp;</th>
+   <td>OPTIONAL<br>
+   set to the <b>tag</b> (i.e. - version) for custom tag names</td>
   </tr>
  </tbody>
 </table>
@@ -96,15 +101,15 @@ ____
 
 
 <dl>
- <dt>ewsdocker/debian-base:9.5.3</dt><dd>
+ <dt>ewsdocker/debian-base:9.5.4</dt><dd>
   
     docker run -d \
            --rm \
            -v /etc/localtime:/etc/localtime:ro \
-           -v ${HOME}/workspace-base-9.5.3:/workspace \
-           -v ${HOME}/.config/docker/debian-base-9.5.3:/root \
-           --name=debian-base-9.5.3 \
-       ewsdocker/debian-base:9.5.3  
+           -v ${HOME}/workspace-base-9.5.4:/workspace \
+           -v ${HOME}/.config/docker/debian-base-9.5.4:/root \
+           --name=debian-base-9.5.4 \
+       ewsdocker/debian-base:9.5.4  
 
   </dd>
  </dt>
@@ -118,7 +123,7 @@ ____
 **Test 1**  
 Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:  
 
-    docker exec -it -t debian-base-9.5.3  
+    docker exec -it -t debian-base-9.5.4  
 
 
 Press the Ctrl/C combination and the container should exit, something similar to  
