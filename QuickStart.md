@@ -1,6 +1,11 @@
-### Quick Start
+### Quick Start ewsdocker/debian-base:9.5.5
 
 The information on this page has been designed to get the **ewsdocker/debian-base** container built as quickly as possible.  
+
+____  
+
+### What's new or changed in this version?  
+Version notes are available on the [ewsdocker wiki](https://github.com/ewsdocker/ewsdocker.github.io/wiki) at [notes-debian-base](https://github.com/ewsdocker/ewsdocker.github.io/wiki/notes-debian-base).  
 
 ____  
 
