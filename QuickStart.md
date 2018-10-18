@@ -14,9 +14,9 @@ ____
 A pre-made docker image of **ewsdocker/debian-base** is available from [ewsdocker/debian-base](https://hub.docker.com/r/ewsdocker/debian-base/) at [Docker Hub](https://hub.docker.com).  
 ______  
 
-**Installing ewsdocker/debian-base**  
+### Installing ewsdocker/debian-base  
 
-The following scripts will download the the selected **ewsdocker/debian-base** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
+The following scripts will download the selected **ewsdocker/debian-base** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
 
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
@@ -91,7 +91,7 @@ The following table shows the setting of container value(s):
 
 ____  
 
-**Running the installed scripts**
+#### Running the installed scripts
 
 After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:
 <ol>
@@ -102,7 +102,7 @@ After running the above command script, and using the settings indicated, the do
 
 ____  
 
-**Executable scripts**  
+**Execution scripts**  
 
 
 <dl>
@@ -150,8 +150,7 @@ This setting may be changed in the Dockerfile (using the RUN command) when build
 
 ------
 
-**Packages**  
-
+#### Packages  
 Among the additional packages are   
 
 <ul>
