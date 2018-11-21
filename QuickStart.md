@@ -1,4 +1,4 @@
-### Quick Start ewsdocker/debian-base:9.5.6
+### Quick Start ewsdocker/debian-base:9.5.7
 
 The information on this page has been designed to get the **ewsdocker/debian-base** container built as quickly as possible.  
 
@@ -21,16 +21,16 @@ The following scripts will download the selected **ewsdocker/debian-base** image
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ewsdocker/debian-base:9.5.6</dt><dd>
+ <dt>ewsdocker/debian-base:9.5.7</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-base-9.5.6:/root \
-               --name=debian-base-9.5.6 \
-           ewsdocker/debian-base:9.5.6 lms-setup  
+               -v ${HOME}/.config/docker/debian-base-9.5.7:/root \
+               --name=debian-base-9.5.7 \
+           ewsdocker/debian-base:9.5.7 lms-setup  
 
   </dd>
  </dt>
@@ -61,7 +61,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <th>&nbsp;/root&nbsp;</th>
-   <td>~/.config/docker/debian-base-9.5.6</td>
+   <td>~/.config/docker/debian-base-9.5.7</td>
   </tr>
  </tbody>
 </table>
@@ -106,15 +106,15 @@ ____
 
 
 <dl>
- <dt>ewsdocker/debian-base:9.5.6</dt><dd>
+ <dt>ewsdocker/debian-base:9.5.7</dt><dd>
   
     docker run -d \
            --rm \
            -v /etc/localtime:/etc/localtime:ro \
-           -v ${HOME}/workspace-base-9.5.6:/workspace \
-           -v ${HOME}/.config/docker/debian-base-9.5.6:/root \
-           --name=debian-base-9.5.6 \
-       ewsdocker/debian-base:9.5.6  
+           -v ${HOME}/workspace-base-9.5.7:/workspace \
+           -v ${HOME}/.config/docker/debian-base-9.5.7:/root \
+           --name=debian-base-9.5.7 \
+       ewsdocker/debian-base:9.5.7  
 
   </dd>
  </dt>
@@ -126,7 +126,7 @@ ____
 **Test 1**  
 Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:  
 
-    docker exec -it -t debian-base-9.5.6  
+    docker exec -it -t debian-base-9.5.7  
 
 
 Press the Ctrl/C combination and the container should exit, something similar to  

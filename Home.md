@@ -1,4 +1,4 @@
-# ewsdocker/debian-base:9.5.6  
+# ewsdocker/debian-base:9.5.7  
 
 **ewsdocker/debian-base** is a **Debian**-based docker image.  It adds several system utilities and libraries to the *library/debian* core docker image that are nominally required to properly utilize the *library/debian* docker image, and adds system initialization and supervisor functions (adapted from [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu)) for better control.  
 
