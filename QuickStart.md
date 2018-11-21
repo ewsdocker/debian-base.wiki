@@ -1,4 +1,4 @@
-### Quick Start ewsdocker/debian-base:9.5.5
+### Quick Start ewsdocker/debian-base:9.5.6
 
 The information on this page has been designed to get the **ewsdocker/debian-base** container built as quickly as possible.  
 
@@ -21,16 +21,16 @@ The following scripts will download the selected **ewsdocker/debian-base** image
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ewsdocker/debian-base:9.5.5</dt><dd>
+ <dt>ewsdocker/debian-base:9.5.6</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-base-9.5.5:/root \
-               --name=debian-base-9.5.5 \
-           ewsdocker/debian-base:9.5.5 lms-setup  
+               -v ${HOME}/.config/docker/debian-base-9.5.6:/root \
+               --name=debian-base-9.5.6 \
+           ewsdocker/debian-base:9.5.6 lms-setup  
 
   </dd>
  </dt>
@@ -61,7 +61,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <th>&nbsp;/root&nbsp;</th>
-   <td>~/.config/docker/debian-base-9.5.5</td>
+   <td>~/.config/docker/debian-base-9.5.6</td>
   </tr>
  </tbody>
 </table>
@@ -102,33 +102,31 @@ After running the above command script, and using the settings indicated, the do
 
 ____  
 
-**Execution scripts**  
+#### Execution scripts  
 
 
 <dl>
- <dt>ewsdocker/debian-base:9.5.5</dt><dd>
+ <dt>ewsdocker/debian-base:9.5.6</dt><dd>
   
     docker run -d \
            --rm \
            -v /etc/localtime:/etc/localtime:ro \
-           -v ${HOME}/workspace-base-9.5.5:/workspace \
-           -v ${HOME}/.config/docker/debian-base-9.5.5:/root \
-           --name=debian-base-9.5.5 \
-       ewsdocker/debian-base:9.5.5  
+           -v ${HOME}/workspace-base-9.5.6:/workspace \
+           -v ${HOME}/.config/docker/debian-base-9.5.6:/root \
+           --name=debian-base-9.5.6 \
+       ewsdocker/debian-base:9.5.6  
 
   </dd>
  </dt>
 </dl>
 
 ____  
-
-
-**Simple tests**  
+#### Simple tests  
 
 **Test 1**  
 Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:  
 
-    docker exec -it -t debian-base-9.5.5  
+    docker exec -it -t debian-base-9.5.6  
 
 
 Press the Ctrl/C combination and the container should exit, something similar to  
@@ -138,8 +136,7 @@ Press the Ctrl/C combination and the container should exit, something similar to
     *** Killing all processes...  
 
 ______  
-
-**locale**  
+#### locale  
 
 The following locale is automatically created in the image:  
 
@@ -178,13 +175,4 @@ Among the additional packages are
 </ul>  
 
 ______  
-
-**Documentation**  
-
-Documentation for this docker image is provided by the original [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image documentation at https://github.com/nimmis/docker-ubuntu.  
-
-When following the narrative, replace [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) with **ewsdocker/debian-base**, and **ubuntu** with **debian**.  The provided functions and utilities are identical to the original image, except that they are being run under **Debian**.  
-
-____
-
 [Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-base/wiki/)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Bleeding-edge Testing](https://github.com/ewsdocker/debian-base/wiki/EdgeTesting)  

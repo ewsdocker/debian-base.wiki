@@ -20,7 +20,18 @@ The following table shows the relationship between the current **Docker Tag** _n
   </thead>
   <tbody>
     <tr>
+      <th>9.5.6</th>
+      <th>9.5.6</th>
+      <th>9.5</th>
+    </tr>
+    <tr>
       <th>edge</th>
+      <th>9.5.7</th>
+      <th>9.5</th>
+    </tr>
+    <tr><th colspan="3">&nbsp;</th></tr>
+    <tr>
+      <th>9.5.6</th>
       <th>9.5.6</th>
       <th>9.5</th>
     </tr>
@@ -29,7 +40,6 @@ The following table shows the relationship between the current **Docker Tag** _n
       <th>9.5.5</th>
       <th>9.5</th>
     </tr>
-    <tr><th colspan="3">&nbsp;</th></tr>
     <tr>
       <th>9.5.4</th>
       <th>9.5.4</th>
