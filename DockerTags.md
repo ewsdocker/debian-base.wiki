@@ -21,17 +21,33 @@ The following table shows the relationship between the current **Docker Tag** _n
   <tbody>
     <tr><th colspan="3"><br />Newest Version<br /><br /></th></tr>
     <tr>
-      <th>9.5.7</th>
-      <th>9.5.7</th>
-      <th>9.5</th>
+      <th>9.6.1</th>
+      <th>9.6.1</th>
+      <th>9.6</th>
     </tr>
     <tr><th colspan="3"><br />Edge Version<br /><br /></th></tr>
     <tr>
       <th>edge</th>
+      <th>9.6.2</th>
+      <th>9.6</th>
+    </tr>
+    <tr><th colspan="3"><br />Version History<br /><br /></th></tr>
+    <tr>
+      <th>9.6.1</th>
+      <th>9.6.1</th>
+      <th>9.6</th>
+    </tr>
+    <tr>
+      <th>9.6.0</th>
+      <th>9.6.0</th>
+      <th>9.6</th>
+    </tr>
+    <tr><td colspan=3>&nbsp;</td></tr>
+    <tr>
+      <th>9.5.8</th>
       <th>9.5.8</th>
       <th>9.5</th>
     </tr>
-    <tr><th colspan="3"><br />Available Versions<br /><br /></th></tr>
     <tr>
       <th>9.5.7</th>
       <th>9.5.7</th>
